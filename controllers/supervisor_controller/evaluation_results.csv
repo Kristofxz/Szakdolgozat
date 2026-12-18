@@ -1,2 +1,15 @@
 Map_Seed,Controller,Result,Steps,Sim_Time_Sec
-8574,greedy_controller,WIN,9221,295.072
+8574,greedy_controller,WIN,9218,294.976
+8574,heuristic_controller,WIN,13732,439.424
+8574,tf_controller,LOSS,10497,335.904
+8575,greedy_controller,WIN,9216,294.912
+8575,heuristic_controller,WIN,7738,247.616
+8575,tf_controller,WIN,5235,167.52
+8576,greedy_controller,WIN,14441,462.112
+8576,heuristic_controller,WIN,6976,223.232
+8576,tf_controller,WIN,4009,128.288
+8577,greedy_controller,TIMEOUT,50001,1600.032
+8577,heuristic_controller,WIN,7719,247.008
+8577,tf_controller,WIN,5243,167.776
+8578,greedy_controller,WIN,9991,319.712
+8578,heuristic_controller,WIN,6964,222.848
